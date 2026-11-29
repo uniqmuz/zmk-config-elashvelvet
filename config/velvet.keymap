@@ -86,11 +86,11 @@
 
         layer_1 {
             bindings = <
-&kp GRAVE     &kp F1  &kp F2  &kp F3  &kp F4  &kp F5          &kp F6    &kp F7     &kp F8     &kp F9     &kp F10  &kp F11
-&trans        &trans  &trans  &trans  &trans  &trans  &trans  &kp HOME  &kp PG_DN  &kp PG_UP  &kp END    &trans   &kp F12
-&kp CAPSLOCK  &trans  &trans  &trans  &trans  &trans  &trans  &kp LEFT  &kp UP     &kp DOWN   &kp RIGHT  &trans   &trans
-&trans        &trans  &trans  &trans  &trans  &trans  &trans  &kp INS   &trans     &trans     &trans     &trans   &trans
-              &trans  &trans  &trans  &trans  &trans          &trans    &trans     &trans     &trans     &trans
+&kp GRAVE     &kp F1  &kp F2  &kp F3  &kp F4  &kp F5          &kp F6    &kp F7     &kp F8        &kp F9     &kp F10  &kp F11
+&trans        &trans  &trans  &trans  &trans  &trans  &trans  &kp HOME  &kp PG_DN  &kp PG_UP     &kp END    &trans   &kp F12
+&kp CAPSLOCK  &trans  &trans  &trans  &trans  &trans  &trans  &kp LEFT  &kp DOWN   &kp UP_ARROW  &kp RIGHT  &trans   &trans
+&trans        &trans  &trans  &trans  &trans  &trans  &trans  &kp INS   &trans     &trans        &trans     &trans   &trans
+              &trans  &trans  &trans  &trans  &trans          &trans    &trans     &trans        &trans     &trans
             >;
 
             sensor-bindings = <&scroll_encoder>, <&rsr_trans>;
